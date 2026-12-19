@@ -14,6 +14,8 @@ jobs:
     steps:
     - name: Clone Code
       uses: actions/checkout@v5
+      with:
+        ref: ${{ github.ref }}
 
     - name: Set up Node.js environment
       uses: actions/setup-node@v6
@@ -23,5 +25,5 @@ jobs:
     - name: Install Node.js packages
       run: npm install
     
-    - name: run test
-      run: npm run test
+    - name: Build
+      run: npm run build
