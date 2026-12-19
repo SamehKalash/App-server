@@ -1,0 +1,18 @@
+#name 
+name : HTTP APP workflow
+
+#events
+on:
+  push:
+    branches:
+      - main
+      - master
+      - "feature/**"
+#jobs
+jobs:
+  SayHello:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Say Hello
+        run: echo "Hello World"
+
