@@ -15,4 +15,8 @@ jobs:
     steps:
       - name: Say Hello
         run: echo "Hello World"
+      -name : Check whoami / Dockerversion
+        run: |
+          whoami
+          docker --version
 
