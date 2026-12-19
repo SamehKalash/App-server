@@ -13,13 +13,13 @@ jobs:
   Say Hello:
     runs-on: ubuntu-latest
     steps:
-      - name: Say Hello
+      - name: SayHello
         run: echo "Hello World"
 
   Docker Vesion:
     runs-on: ubuntu-latest
     steps:
-      - name: Check Docker Version
+      - name: 'Check Docker Version'
         run: |
           whoami
           docker --version
