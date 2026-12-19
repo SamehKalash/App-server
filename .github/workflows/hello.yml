@@ -10,13 +10,13 @@ on:
       - "feature/**"
 #jobs
 jobs:
-  Say Hello:
+  SayHello:
     runs-on: ubuntu-latest
     steps:
       - name: SayHello
         run: echo "Hello World"
 
-  Docker Vesion:
+  DockerVesion:
     runs-on: ubuntu-latest
     steps:
       - name: 'Check Docker Version'
