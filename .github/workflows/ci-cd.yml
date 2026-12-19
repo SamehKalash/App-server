@@ -1,0 +1,27 @@
+#name 
+name : HTTP Nodejs APP workflow
+
+#events
+on:
+  push:
+    branches:
+      - main
+
+#jobs
+jobs: 
+  TestandBuild:
+    runs-on: ubuntu-latest
+    steps:
+    -name: Clone Code
+     uses: actions/checkout@v5
+
+    -name: Set up Node.js environment
+     uses: actions/setup-node@v6
+     with:
+       node-version: 24
+
+    -name: Install Node.js packages
+     run: npm install
+    
+    -name: run test
+     run: npm run test
